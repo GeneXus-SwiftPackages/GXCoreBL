@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXCoreBLWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXStandardClasses.git", exact: "5.1.0-beta.18")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXStandardClasses.git", exact: "5.1.0-beta.19")
 	],
 	targets: [
 		.target(name: "GXCoreBLWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXCoreBL",
-			url: "https://pkgs.genexus.dev/iOS/beta/GXCoreBL-5.1.0-beta.18.xcframework.zip",
-			checksum: "d34de70239161fb8c81ad0caad176b5b13f5c3534f50d7b4a90f85dfd3396d30"
+			url: "https://pkgs.genexus.dev/iOS/beta/GXCoreBL-5.1.0-beta.19.xcframework.zip",
+			checksum: "4ed3e1a86a0194e404d9a268bbaea307874b6a76a65b7dc89f0be0f819e36c88"
 		)
 	]
 )
